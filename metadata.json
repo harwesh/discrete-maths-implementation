@@ -1,0 +1,6 @@
+{
+  "name": "Propositional Logic & Truth Table Analyzer",
+  "description": "Automated truth table generation, Shunting-yard infix-to-postfix parsing, logical classification, and equivalence checking for Discrete Mathematics (UBA0422).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
